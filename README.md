@@ -17,8 +17,10 @@ Keylogging without consent is illegal and unethical.
 
 ```bash
 cargo build
+```
 
 ## Run
 
 ```bash
 cargo run
+```
