@@ -16,4 +16,9 @@ Keylogging without consent is illegal and unethical.
 ## Build
 
 ```bash
-cargo build --release
+cargo build
+
+## Run
+
+```bash
+cargo run
